@@ -139,7 +139,7 @@ export default function Hero() {
                 <ArrowRight size={16} />
               </a>
               <a
-                href="https://docs.google.com/document/d/1g1z_RQuVAeh9E0GG_SA0iRtTNEhZJXQF/edit?usp=sharing&ouid=108546869926084116546&rtpof=true&sd=true"
+                href="https://docs.google.com/document/d/1B2BpQUze-DxWq4t1m8CDtxsqXYRT1ER8/edit?usp=sharing&ouid=108546869926084116546&rtpof=true&sd=true"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-outline-emerald"
