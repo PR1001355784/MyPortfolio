@@ -3,6 +3,13 @@ import { GraduationCap, BookOpen, BookText, Globe } from 'lucide-react'
 const educationItems = [
   {
     icon: GraduationCap,
+    degree: 'M.Tech — Computer Science Engineering',
+    school: 'Lakshmi Narain College of Technology, Bhopal, MP',
+    meta: 'Pursuing [2026 — Excepted 2028]',
+    desc: 'Advanced study in Machine Learning, Distributed Systems, Cloud Computing, Cyber Security, and Complex Algorithms.',
+  },
+  {
+    icon: GraduationCap,
     degree: 'B.Tech — Computer Science Engineering',
     school: 'Bansal Institute of Research and Technology, Bhopal, MP',
     meta: '2021 — 2025 · CGPA: 6.69 / 10',
